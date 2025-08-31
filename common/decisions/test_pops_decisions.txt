@@ -1,0 +1,30 @@
+﻿test_add_techs_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+			every_country = {
+				add_era_researched = era_1
+				add_era_researched = era_2
+				add_era_researched = era_3
+				add_era_researched = era_4
+				add_era_researched = era_5
+				add_era_researched = era_7
+				add_era_researched = era_8
+				add_era_researched = era_9
+				add_era_researched = era_10
+				add_era_researched = era_11
+				add_era_researched = era_12
+			}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}

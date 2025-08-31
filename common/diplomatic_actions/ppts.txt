@@ -1,0 +1,34 @@
+﻿ppts_decision = {
+	groups= {
+		general
+	}
+
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	selectable = {
+		is_subject = no
+	}
+
+	potential = {
+		scope:target_country = {
+			is_subject = no
+		}
+	}
+
+	possible = {
+		is_ai = no
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = 200 }
+		create_diplomatic_pact = { country = scope:target_country type = puppet }
+	}
+
+	ai = {
+		propose_score = {
+			value = -10000
+		}
+	}
+}

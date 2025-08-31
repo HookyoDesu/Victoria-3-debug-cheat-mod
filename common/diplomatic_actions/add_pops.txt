@@ -1,0 +1,31 @@
+﻿addpops_decision = {
+	groups= {
+		general
+	}
+
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	selectable = {
+	}
+
+	potential = {
+	}
+
+	possible = {
+		is_ai = no
+	}
+
+	accept_effect = {
+		scope:target_country = {
+			add_modifier = test_modifier_birth
+		}
+	}
+
+	ai = {
+		propose_score = {
+			value = -10000
+		}
+	}
+}

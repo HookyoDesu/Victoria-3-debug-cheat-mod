@@ -1,0 +1,142 @@
+﻿l_russian:
+ test_education_decision:0 "Начать кампанию по образованию"
+ test_education_decision_remove:0 "Закончить кампанию по образованию"
+ test_modifier_education:0 "Образовательная кампания"
+ test_education_decision_desc:0 "Начать кампанию по образованию"
+ test_education_decision_remove_desc:0 "Закончить кампанию по образованию"
+
+ test_assimilation_decision:0 "Начать кампанию по ассимиляции"
+ test_assimilation_decision_remove:0 "Закончить кампанию по ассимиляции"
+ test_modifier_assimilation:0 "Кампания по ассимиляции"
+ test_assimilation_decision_desc:0 "Начать кампанию по ассимиляции"
+ test_assimilation_decision_remove_desc:0 "Закончить кампанию по ассимиляции"
+
+ test_enact_decision:0 "Начать кампанию по внедрению"
+ test_enact_decision_remove:0 "Закончить кампанию по внедрению"
+ test_modifier_enact:0 "Кампания внедрения"
+ test_enact_decision_desc:0 "Начать кампанию по внедрению"
+ test_enact_decision_remove_desc:0 "Закончить кампанию по внедрению"
+
+ test_diplomatic_decision:0 "Начать дипломатическую кампанию"
+ test_diplomatic_decision_remove:0 "Закончить дипломатическую кампанию"
+ test_modifier_diplomatic:0 "Дипломатическая кампания"
+ test_diplomatic_decision_desc:0 "Начать дипломатическую кампанию"
+ test_diplomatic_decision_remove_desc:0 "Закончить дипломатическую кампанию"
+
+ test_attack_decision:0 "Начать модернизацию армии"
+ test_attack_decision_remove:0 "Закончить модернизацию армии"
+ test_modifier_attack:0 "Кампания модернизации армии"
+ test_attack_decision_desc:0 "Начать модернизацию армии"
+ test_attack_decision_remove_desc:0 "Закончить модернизацию армии"
+
+ test_migrate_decision:0 "Начать кампанию по миграции"
+ test_migrate_decision_remove:0 "Закончить кампанию по миграции"
+ test_modifier_migrate:0 "Кампания миграции"
+ test_migrate_decision_desc:0 "Начать кампанию по миграции"
+ test_migrate_decision_remove_desc:0 "Закончить кампанию по миграции"
+
+ test_money_decision:0 "Начать печать денег"
+ test_money_decision_remove:0 "Закончить печать денег"
+ test_modifier_money:0 "Кампания печати денег"
+ test_money_decision_desc:0 "Начать печать денег"
+ test_money_decision_remove_desc:0 "Закончить печать денег"
+
+ test_birth_decision:0 "Начать кампанию по рождаемости"
+ test_birth_decision_remove:0 " Закончить кампанию по рождаемости"
+ test_modifier_birth:0 "Кампания по рождаемости"
+ test_birth_decision_desc:0 "Начать кампанию по рождаемости"
+ test_birth_decision_remove_desc:0 "Закончить кампанию по рождаемости"
+
+ test_construction_decision:0 "Начать кампанию по строительству"
+ test_construction_decision_remove:0 "Закончить кампанию по строительству"
+ test_modifier_construction:0 "Строительная кампания"
+ test_construction_decision_desc:0 "Начать кампанию по строительству"
+ test_construction_decision_remove_desc:0 "Закончить кампанию по строительству"
+
+ test_prod_decision:0 "Начать кампанию по производству"
+ test_prod_decision_remove:0 "Закончить кампанию по производству"
+ test_modifier_prod:0 "Производственная кампания"
+ test_prod_decision_desc:0 "Начать кампанию по производству"
+ test_prod_decision_remove_desc:0 0"Закончить кампанию по производству"
+
+ test_prod2_decision:0 "Начать кампанию по производству"
+ test_prod2_decision_remove:0 "Закончить кампанию по производству"
+ test_modifier_prod2:0 "Производственная кампания"
+ test_prod2_decision_desc:0 "Начать кампанию по производству"
+ test_prod2_decision_remove_desc:0 "Закончить кампанию по производству"
+
+ test_prod3_decision:0 "Начать кампанию по производству"
+ test_prod3_decision_remove:0 "Закончить кампанию по производству"
+ test_modifier_prod3:0 "Производственная кампания"
+ test_prod3_decision_desc:0 "Начать кампанию по производству"
+ test_prod3_decision_remove_desc:0 "Закончить кампанию по производству"
+
+ test_prod4_decision:0 "Начать кампанию по производству"
+ test_prod4_decision_remove:0 "Закончить кампанию по производству"
+ test_modifier_prod4:0 "Производственная кампания"
+ test_prod4_decision_desc:0 "Начать кампанию по производству"
+ test_prod4_decision_remove_desc:0 "Закончить кампанию по производству"
+
+ test_add_war_decision:0 "Начать кампанию по дипломатии"
+ test_add_war_decision_remove:0 "Закончить кампанию по дипломатии"
+ test_modifier_add_war:0 "Дипломатическая кампания"
+ test_add_war_decision_desc:0 "Начать кампанию по дипломатии"
+ test_add_war_decision_remove_desc:0 "Закончить кампанию по дипломатии"
+
+ test_money_add_decision:0 "Экстренная печать денег"
+ test_money_add_decision_desc:0 "Экстренная печать денег"
+
+ test_become_normal_decision:0 "Стать признаным"
+ test_become_normal_decision_desc:0 "Стать признаным"
+
+ test_remove_literacy_decision:0 "Убрать 5% образованности"
+ test_remove_literacy_decision_desc:0 "Убрать 5% образованности"
+
+ test_add_literacy_decision:0 "Добавить 5% образованности"
+ test_add_literacy_decision_desc:0 "Добавить 5% образованности"
+
+ test_remove_pops_in_country_decision:0 "Убить не нац. население (Ивент)"
+ test_remove_pops_in_country_decision_desc:0 "Убить не нац. население (Ивент)"
+
+ test_remove_pops_in_country_decision2:0 "Убить не нац. население"
+ test_remove_pops_in_country_decision2_desc:0 "Убить не нац. население"
+
+ test_remove_pops_in_country_decision3:0 "Убить не нац. население (Внешние страны)"
+ test_remove_pops_in_country_decision3_desc:0 "Убить не нац. население (Внешние страны)"
+
+ test_remove_pops_in_country_decision4:0 "Убить 99% населения (Внешние страны)"
+ test_remove_pops_in_country_decision4_desc:0 "Убить 99% населения (Внешние страны)"
+
+ test_remove_pops_in_country_decision5:0 "Убить 99% населения"
+ test_remove_pops_in_country_decision5_desc:0 "Убить 99% населения"
+
+ advcm.941:0 "Добавить 5% образованности"
+ advcm.942:0 "Убрать 5% образованности"
+
+ test_remove_not_move_pops_in_country_decision:0 "Разрешить передвижение по не нац. теркам"
+ test_remove_not_move_pops_in_country_decision_desc:0 "Разрешить передвижение по не нац. теркам"
+
+ test_add_not_move_pops_in_country_decision:0 "Запретить передвижение по не нац. теркам"
+ test_add_not_move_pops_in_country_decision_desc:0 "Запретить передвижение по не нац. теркам"
+
+ test_add_birth_pops_in_country_decision:0 "Запретить размножение на не нац. терках"
+ test_add_birth_pops_in_country_decision_desc:0 "Запретить размножение на не нац. терках"
+
+ test_remove_birth_pops_in_country_decision:0 "Разрешить размножение на не нац. терках"
+ test_remove_birth_pops_in_country_decision_desc:0 "Разрешить размножение на не нац. терках"
+
+ test_modifier_unbirth:0 "Запрет на размножение"
+ test_modifier_unmigrate:0 "Запрет на миграцию"
+
+ test_resources_decision:0 "Начать поиск ресурсов"
+ test_resources_decision_remove:0 "Закончить поиск ресурсов"
+ test_resources_decision_desc:0 "Начать поиск ресурсов"
+ test_resources_decision_remove_desc:0 "Закончить поиск ресурсов"
+ test_modifier_resources:0 "Активный поиск ресурсов"
+
+ dvizhenie_decision:0 "Открыть страну"
+ indep_decision:0 "Сделать независимым"
+ pbjoin_decision:0 "Взять в блок"
+ ppts_decision:0 "Сделать марионеткой"
+ rb_decision:0 "Сломать все здания"
+ rm_decision:0 "Сделать должником"

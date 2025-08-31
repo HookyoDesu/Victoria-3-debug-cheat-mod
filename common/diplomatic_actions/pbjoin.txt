@@ -1,0 +1,40 @@
+﻿pbjoin_decision = {
+	groups= {
+		general
+	}
+
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	selectable = {
+		NOT = { is_country_type = decentralized }
+	}
+
+	potential = {
+		scope:target_country = {
+			NOT = { is_country_type = decentralized }
+		}
+	}
+
+	possible = {
+		is_ai = no
+	}
+
+	accept_effect = {
+		change_relations = { country = scope:target_country value = 200 }
+		scope:target_country = {
+			join_power_bloc = ROOT
+			change_relations = { country = ROOT value = 200 }
+		}
+		root.power_bloc = {
+			add_leverage = { target = scope:target_country value = 1000 }
+		}
+	}
+
+	ai = {
+		propose_score = {
+			value = -10000
+		}
+	}
+}

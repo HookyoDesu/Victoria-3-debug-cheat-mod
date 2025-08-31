@@ -1,0 +1,26 @@
+kill_mod_character = {
+	clicksound = "event:/SFX/DLC/1.3_ip1/UI/exile_character"
+
+	potential = {
+		always = yes
+	}
+
+	show_requirements = yes
+
+	possible = {
+		always = yes
+	}
+
+	effect = {
+		this = {
+			kill_character = yes
+		}
+	}
+
+	cooldown = { months = 0 }
+	show_confirmation_box = yes
+
+	ai_chance = {
+		always = no
+	}
+}

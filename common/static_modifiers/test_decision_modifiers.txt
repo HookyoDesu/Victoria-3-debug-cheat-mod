@@ -1,0 +1,186 @@
+﻿test_modifier_education = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_education_access_add = 10000.0
+}
+
+test_modifier_assimilation = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_assimilation_mult = 1000000.0
+	state_conversion_mult = 1000000.0
+	country_assimilation_violent_hostility_mult = 1000000.0
+	country_assimilation_open_prejudice_mult = 1000000.0
+	country_assimilation_cultural_erasure_mult = 1000000.0
+	country_assimilation_second_rate_citizen_mult = 1000000.0
+	country_assimilation_full_acceptance_mult = 1000000.0
+	#state_capitalists_investment_pool_efficiency_mult = 1000000.0
+	country_private_construction_allocation_mult = 1000000.0
+	building_nationalization_cost_mult = -1.0
+	state_loyalism_increases_violent_hostility_mult = 1000000.0
+	state_loyalism_increases_cultural_erasure_mult = 1000000.0
+	state_loyalism_increases_open_prejudice_mult = 1000000.0
+	state_loyalism_increases_second_rate_citizen_mult = 1000000.0
+	state_loyalism_increases_full_acceptance_mult = 1000000.0
+	building_nationalization_radicals_mult = -1.0
+	country_loyalism_increases_violent_hostility_mult = 1000000.0
+	country_loyalism_increases_cultural_erasure_mult = 1000000.0
+	country_loyalism_increases_open_prejudice_mult = 1000000.0
+	country_loyalism_increases_second_rate_citizen_mult = 1000000.0
+	country_loyalism_increases_full_acceptance_mult = 1000000.0
+	political_movement_radicalism_add = -1000000.0
+	state_radicals_from_political_movements_mult = -1000000.0
+	state_loyalists_from_political_movements_mult = 1000000.0
+	state_radicalism_increases_violent_hostility_mult = -1000000.0
+	state_radicalism_increases_cultural_erasure_mult = -1000000.0
+	state_radicalism_increases_open_prejudice_mult = -1000000.0
+	state_radicalism_increases_second_rate_citizen_mult = -1000000.0
+	state_radicalism_increases_full_acceptance_mult = -1000000.0
+	country_radicals_from_conquest_mult = -1000000.0
+	country_radicalism_increases_violent_hostility_mult = -1000000.0
+	country_radicalism_increases_cultural_erasure_mult = -1000000.0
+	country_radicalism_increases_open_prejudice_mult = -1000000.0
+	country_radicalism_increases_second_rate_citizen_mult = -1000000.0
+	country_radicalism_increases_full_acceptance_mult = -1000000.0
+}
+
+test_modifier_enact = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_law_enactment_time_mult = -1000000.0
+	country_law_enactment_success_add = 1.0
+	country_promotion_attraction_mult = 10000000.0
+	country_suppression_attraction_mult = -10000000.0
+	country_bolster_attraction_mult = 10000000.0
+	country_legitimacy_base_add = 100.0
+	country_institution_size_change_speed_mult = 1000.0
+	country_tech_research_speed_mult = 10000000.0
+	power_bloc_leverage_generation_mult = 1500.0
+	country_base_law_enactment_support_add = 999.0
+	interest_group_law_support_add = 999.0
+	country_allow_enacting_decrees_in_subject_bool = yes
+}
+
+test_modifier_diplomatic = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_influence_add = 5000.0
+	country_authority_add = 5000.0
+	country_diplomatic_play_maneuvers_add = 100000
+	country_infamy_decay_mult = 1000000.0
+	country_infamy_generation_mult = -1.0
+	country_improve_relations_speed_mult = 10.0
+	country_damage_relations_speed_mult = 10.0
+	//country_max_declared_interests_mult = 100.0
+}
+
+test_modifier_attack= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	battle_casualties_mult = -1000.0
+	#unit_offense_mult = 1000.0
+	unit_army_offense_mult = 1000.0
+	unit_navy_offense_mult = 1000.0
+	unit_morale_loss_mult = -1000.0
+	unit_kill_rate_add = 1000.0
+	unit_advancement_speed_mult = 1000.0
+	unit_supply_consumption_mult = -1000.0
+	military_formation_mobilization_speed_mult = 1000.0
+	military_formation_movement_speed_mult = 1000.0
+	military_formation_organization_gain_mult = 1000.0
+	country_prestige_from_army_power_projection_mult = -100.0
+	country_prestige_from_navy_power_projection_mult = -100.0
+}
+
+test_modifier_migrate= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_slave_import_mult = 1000000.0
+	state_migration_quota_mult = 1.0
+	state_migration_pull_mult = 1.0
+	state_migration_push_mult = 1.0
+}
+
+test_modifier_money= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_minting_add = 10000000000.0
+}
+
+test_modifier_birth= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_birth_rate_mult = 100.0
+}
+
+test_modifier_construction= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_construction_add = 500000
+	state_construction_mult = 500000.0
+	country_max_weekly_construction_progress_add = 50000.0
+}
+
+test_modifier_prod= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	building_goods_input_mult = -1.0
+}
+
+test_modifier_prod2= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	#goods_output_oil_mult = 100.0
+	country_company_throughput_bonus_add = 1.0
+	state_trade_advantage_mult = 100.0
+	state_trade_capacity_mult = 100.0
+	country_free_charters_add = 100.0
+}
+
+test_modifier_prod3= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	#building_group_bg_manufacturing_throughput_add = 10.0
+	#building_group_bg_agriculture_throughput_add = 10.0
+	#building_group_bg_ranching_throughput_add = 10.0
+	#building_group_bg_plantations_throughput_add = 10.0
+	#building_group_bg_mining_throughput_add = 10.0
+	#building_group_bg_logging_throughput_add = 10.0
+	building_throughput_add = 100.0
+}
+
+test_modifier_prod4= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	building_subsistence_output_mult = 10.0
+}
+
+test_modifier_add_war= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	unit_occupation_mult = 1000000.0
+	unit_experience_gain_mult = 1000000.0
+	battle_casualties_mult = -1000000.0
+	unit_kill_rate_add = 1000000.0
+	unit_supply_consumption_mult = -1000000.0
+}
+
+test_modifier_colonization= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_colony_growth_creation_mult = 1000
+	state_colony_growth_speed_mult = 1000
+	state_non_homeland_colony_growth_speed_mult = 1000
+	country_tension_decay_mult = 1000
+	country_liberty_desire_of_subjects_add = -1000000.0
+	country_law_enactment_imposition_success_add = 100.0
+	country_max_companies_add = 100.0
+	country_trade_route_quantity_mult = 100.0
+}
+
+test_modifier_wealth= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	//state_infrastructure_mult = 100.0
+	state_migration_quota_mult = 1000000
+}
+
+test_modifier_resources= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_resource_discovery_chance_mult = 1000000
+	country_resource_depletion_chance_mult = -1000000
+}
+
+add_country_pops_modifier= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_accepted_birth_rate_mult = 100.0
+}
+
+kill_country_pops_modifier= {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	state_mortality_mult = 100.0
+}

@@ -1,0 +1,46 @@
+﻿namespace = advcm
+
+advcm.1 = {								# set variable
+	type = country_event
+	hidden = yes
+	immediate = {
+		set_global_variable = {
+			name = advcm_player_country
+			value = this
+		}
+	}
+}
+
+advcm.941 = { # 识字率+		Inc Literacy Rate
+	type = country_event
+	hidden = yes
+	immediate = {
+		hidden_effect = {
+			every_scope_pop = {
+				set_pop_literacy = {
+					literacy_rate = {
+						value = root.literacy_rate
+						add = 0.05
+					}
+				}
+			}
+		}
+	}
+}
+
+advcm.942 = { # 识字率-		Red Literacy Rate
+	type = country_event
+	hidden = yes
+	immediate = {
+		hidden_effect = {
+			every_scope_pop = {
+				set_pop_literacy = {
+					literacy_rate = {
+						value = root.literacy_rate
+						add = -0.05
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,33 @@
+﻿rm_decision = {
+	groups= {
+		general
+	}
+
+	requires_approval = no
+	should_notify_third_parties = no
+	show_effect_in_tooltip = yes
+
+	selectable = {
+	}
+
+	potential = {
+	}
+
+	possible = {
+		is_ai = no
+	}
+
+	accept_effect = {
+		scope:target_country = {
+			add_investment_pool = -500000000000
+			add_treasury = -500000000000
+			seize_investment_pool = yes
+		}
+	}
+
+	ai = {
+		propose_score = {
+			value = -10000
+		}
+	}
+}

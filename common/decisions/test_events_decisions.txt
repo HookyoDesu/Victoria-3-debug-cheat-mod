@@ -1,0 +1,105 @@
+﻿test_add_research_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		add_era_researched = era_1
+		add_era_researched = era_2
+		add_era_researched = era_3
+		add_era_researched = era_4
+		add_era_researched = era_5
+		add_era_researched = era_6
+		add_era_researched = era_7
+		add_era_researched = era_8
+		add_era_researched = era_9
+		add_era_researched = era_10
+		add_era_researched = era_11
+		add_era_researched = era_12
+		add_technology_researched = zw_tech_coal_sulfur
+		add_technology_researched = zw_tech_iron_lead
+		add_technology_researched = zw_tech_oil
+		add_technology_researched = zw_tech_fish
+		add_technology_researched = zw_tech_wood_rubber
+		add_technology_researched = zw_tech_arable_land
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_add_literacy_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		trigger_event = {
+			id = advcm.941
+			days = 0
+			popup = yes
+		}
+		set_pop_literacy = {
+			literacy_rate = {
+				value = 1.0
+			}
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_remove_literacy_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		trigger_event = {
+			id = advcm.942
+			days = 0
+			popup = yes
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_become_normal_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		set_country_type = recognized
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}

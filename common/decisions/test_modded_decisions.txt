@@ -1,0 +1,1031 @@
+﻿test_flagging_decision = {
+	is_shown = {
+		is_player = yes
+		NOT = {
+			has_variable = flagged_country
+		 }
+		NOT = {
+			any_country = {
+				has_variable = flagged_country
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 NOT = {
+			any_country = {
+				has_variable = flagged_country
+			 }
+		}
+     }
+
+     when_taken = {
+		set_variable = flagged_country
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_flagging_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+		is_player = yes
+		has_variable = flagged_country
+	}
+	
+	when_taken = {
+		remove_variable = flagged_country
+	}
+	
+	ai_chance = {
+		base = 0
+	}
+}
+
+test_education_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_education
+		 }
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_education
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_education
+			 }
+		}
+     }
+
+     when_taken = {
+		hidden_effect = {
+			
+		}
+		add_modifier = {
+			name = test_modifier_education
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_education_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_education
+	}
+	possible = {
+		has_variable = flagged_country
+         is_player = yes
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_education
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_assimilation_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_assimilation
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_assimilation
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_assimilation
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_assimilation
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_assimilation_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_assimilation
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_assimilation
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_enact_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_enact
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_enact
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_enact
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_enact
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_enact_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_enact
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_enact
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_diplomatic_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_diplomatic
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_diplomatic
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_diplomatic
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_diplomatic
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_diplomatic_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_diplomatic
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_diplomatic
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_attack_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_attack
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_attack
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_attack
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_attack
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_attack_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_attack
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_attack
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_attack
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_migrate_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_migrate
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_migrate
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_migrate
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_migrate
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_migrate_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_migrate
+	}
+	possible = {
+         is_player = yes
+		 has_modifier = test_modifier_migrate
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_migrate
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_money_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_money
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_money
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_money
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_money
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_money
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_money_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_money
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_money
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_money
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_birth_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_birth
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_birth
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_birth
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_birth
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_birth
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_birth_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_birth
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_birth
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_birth
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_construction_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_construction
+		 }
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_construction
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			any_country = {
+				has_modifier = test_modifier_construction
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_construction
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_construction_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_construction
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_construction
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_prod
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_prod
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_prod
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_prod
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_prod
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_prod
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_money_add_decision= {
+	is_shown = {
+		is_player = yes
+		is_local_player = yes
+		has_variable = flagged_country
+	}
+	possible = {
+         is_player = yes
+		 is_local_player = yes
+		 has_variable = flagged_country
+     }
+
+     when_taken = {
+		add_treasury = 500000000000
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod2_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_prod2
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod2
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_prod2
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod2
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_prod2
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod2_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_prod2
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_prod2
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_prod2
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod3_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_prod3
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod3
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_prod3
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod3
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_prod3
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod3_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_prod3
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_prod3
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_prod3
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod4_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_prod4
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod4
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_prod4
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_prod4
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_prod4
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_prod4_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_prod4
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_prod4
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_prod4
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_add_war_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_add_war
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_add_war
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_add_war
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_add_war
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_add_war
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_add_war_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_add_war
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_add_war
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_add_war
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_colonization_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_colonization
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_colonization
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_colonization
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_colonization
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_colonization
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_colonization_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_colonization
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_colonization
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_colonization
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_wealth_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_wealth
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_wealth
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_wealth
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_wealth
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_wealth
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_wealth_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_wealth
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_wealth
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_wealth
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_resources_decision = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		NOT = {
+			has_modifier = test_modifier_resources
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_resources
+			}
+		}
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 NOT = {
+			has_modifier = test_modifier_resources
+		}
+		NOT = {
+			any_country = {
+				has_modifier = test_modifier_resources
+			}
+		}
+     }
+
+     when_taken = {
+		add_modifier = {
+			name = test_modifier_resources
+		}
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
+
+test_resources_decision_remove = {
+	is_shown = {
+		is_player = yes
+		has_variable = flagged_country
+		has_modifier = test_modifier_resources
+	}
+	possible = {
+         is_player = yes
+		 has_variable = flagged_country
+		 has_modifier = test_modifier_resources
+     }
+
+     when_taken = {
+		remove_modifier = test_modifier_resources
+     }
+
+     ai_chance = {
+         base = 0
+	}
+}
